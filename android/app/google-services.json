@@ -1,0 +1,110 @@
+{
+  "project_info": {
+    "project_number": "356177417924",
+    "project_id": "foodism-6c670",
+    "storage_bucket": "foodism-6c670.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:356177417924:android:62db6cda02cd8dc7cb9b91",
+        "android_client_info": {
+          "package_name": "food.foodism.xyz"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "356177417924-0119eaumq75ghjpf2bqs1o2i56tsqqla.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "food.foodism.xyz",
+            "certificate_hash": "b8dcdd04ae8c5fec2df67b4410c02ef62b0b261d"
+          }
+        },
+        {
+          "client_id": "356177417924-cq1ee73a3787prhot4ka4rec976mgqdv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "food.foodism.xyz",
+            "certificate_hash": "52b2e5148c847d8745d03227485641c08b09099c"
+          }
+        },
+        {
+          "client_id": "356177417924-dnnkpm509dc21tl4hr0um3fp89iuvetm.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "food.foodism.xyz",
+            "certificate_hash": "bad097611531741d75b4cbfa39906238178ab5d1"
+          }
+        },
+        {
+          "client_id": "356177417924-hp80u9sfgv2omulh91fon21p27t009c1.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "food.foodism.xyz",
+            "certificate_hash": "eefacc7612a15166cad2f17bc2d9ae9f0cfa1c41"
+          }
+        },
+        {
+          "client_id": "356177417924-j5cbt9vmo82pm6c4cbf5bqpt5iv2n7oa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "food.foodism.xyz",
+            "certificate_hash": "6d76b9d726835f39a916c009c546cecd541c35e6"
+          }
+        },
+        {
+          "client_id": "356177417924-ridrr33mu416ell88ch5p6lir9fu6j24.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "food.foodism.xyz",
+            "certificate_hash": "7c14989b9fb3661e33d11e073419a57f27fea6f2"
+          }
+        },
+        {
+          "client_id": "356177417924-teq2b11hig01nbui2jca4hik2vo3edkl.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "food.foodism.xyz",
+            "certificate_hash": "230ffa79bba1cc9363be84814ffed3d8e589b9b3"
+          }
+        },
+        {
+          "client_id": "356177417924-u02lfr12bq156fqdq6t04b2r47r0o6tu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "food.foodism.xyz",
+            "certificate_hash": "30d094361e4c5b3dcc75f048092af772cd7929bd"
+          }
+        },
+        {
+          "client_id": "356177417924-7j5bqbaqc4rslfrttan2p6k5clckp1ae.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBveeNZa2QswXiHiSLPpaM77-zflcqh7Js"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "356177417924-7j5bqbaqc4rslfrttan2p6k5clckp1ae.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "356177417924-5i2dn7cmqep6aikjbtsh54s3qtlti2t9.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "food.foodism.xyz"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
